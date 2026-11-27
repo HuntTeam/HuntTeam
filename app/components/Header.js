@@ -13,7 +13,7 @@ export default function Header({ title }) {
 
   const toggleActive = () => {
     setIsActive((prev) => !prev);
-    // document.body.style.overflowY = isActive ? "auto" : "hidden";
+    document.body.style.overflowY = isActive ? "auto" : "hidden";
   };
 
   // Отслеживание позиции курсора
@@ -29,7 +29,7 @@ export default function Header({ title }) {
     <header className={`${style.header} ${isActive ? style.active : ""}`}>
       <nav className={style.nav} aria-label="Основная навигация">
         {/* <HeaderCursor /> */}
-        <Link href="/" className={`${style.logoLink} ${isActive ? "mob" : ""}`}>
+        <Link href="/" className={`${style.logoLink} ${isActive ? style.mob : ""}`}>
           <Image
             alt="Логотип веб-студии HuntTeam"
             src="/logoheader.svg"
@@ -40,7 +40,7 @@ export default function Header({ title }) {
           />
         </Link>
         {title && (
-          <p className={style.titlePage} onClick={toggleActive}>
+          <p className={`${style.titlePage} ${style.logoLink} ${isActive ? style.mob : ""}`} onClick={toggleActive}>
             {title}
           </p>
         )}
@@ -81,7 +81,7 @@ export default function Header({ title }) {
           </li>
           <li className={style.navItem}>
             <Link
-              href="/contact"
+              href="/about#contacts"
               className={`${style.navLink} ${style.linkContact}`}
             >
               Оставить заявку

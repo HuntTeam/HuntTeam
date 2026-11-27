@@ -21,7 +21,7 @@ export default function Home() {
         <Uslugi />
         <Works />
         <While />
-        <Request />
+        {/* <Request /> */}
         <Teatr />
       </main>
       <Footer />

@@ -12,7 +12,7 @@ export default function Cases() {
       <main style={{ background: "black" }}>
         <Landing />
         <Works />
-        <Request />
+        {/* <Request /> */}
       </main>
       <Footer />
     </>

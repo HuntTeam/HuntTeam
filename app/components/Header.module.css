@@ -90,7 +90,7 @@
   background-size: contain;
   transition: 0.4s ease;
 }
-.navList::after {
+/* .navList::after {
   content: "";
   position: absolute;
   right: 100%;
@@ -101,7 +101,7 @@
   background-repeat: no-repeat;
   background-position: center;
   background-image: url("data:image/svg+xml;utf8,<svg width='45' height='127' viewBox='0 0 45 127' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M45 63.5C45 98.5701 45 97 45 127C45 106.5 0 98.5701 0 63.5C0 28.4299 45 10.5 45 3.8147e-06C45 22 45 28.4299 45 63.5Z' fill='%231D1DFF'/></svg>");
-}
+} */
 
 .activeNav {
   display: grid;

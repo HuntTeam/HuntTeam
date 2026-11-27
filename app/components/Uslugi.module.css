@@ -89,7 +89,7 @@
   text-decoration: none;
   z-index: 99;
   position: relative;
-  transition: 0.4s easeкра;
+  transition: 0.4s ease;
 }
 .cardTitle > a:hover {
   color: red;

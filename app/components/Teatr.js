@@ -105,7 +105,9 @@ export default function Teatr() {
                     Можете сотрудничать с нами и оказаться здесь, написав нам
                     отзыв
                   </p>
-                  <button className={style.request}>Заказать</button>
+                  <a href="/about#contacts" className={style.request}>
+                    Заказать
+                  </a>
                 </article>
               </div>
             </div>

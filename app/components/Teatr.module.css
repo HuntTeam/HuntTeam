@@ -152,8 +152,11 @@
   border: 1px solid white;
   color: White;
   font-size: 17px;
+  text-decoration: none;
+  display: block;
   font-family: Unbounded;
 }
+
 @media (max-width: 780px) {
   .sliderContent {
     width: 100%;
