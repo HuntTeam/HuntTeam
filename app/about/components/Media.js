@@ -59,7 +59,7 @@ export default function Media() {
           >
             <h3 className={style.qrTitle}>Телеграм</h3>
             <Images
-              alt="QR-код для подписки на официальный Telegram HuntTeam"
+              alt="QR-код для подписки на официальный Telegram Хантим"
               classname={style.img}
               src={"/qrTG.png"}
               height={597}

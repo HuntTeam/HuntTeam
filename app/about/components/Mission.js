@@ -20,7 +20,7 @@ export default function Mission() {
           <div className={style.missionContent}>
             <div className={style.iconsWrapper}>
               <Images
-                alt={"Логотип HuntTeam в 3D"}
+                alt={"Логотип Хантим в 3D"}
                 classname={style.mini}
                 height={36}
                 width={57}
@@ -69,7 +69,7 @@ export default function Mission() {
         </div>
         <div className={style.defaultPic}>
           <Images
-            alt={"Логотип HuntTeam в 3D"}
+            alt={"Логотип Хантим в 3D"}
             classname={`${style.mini} ${style.horn}`}
             height={327}
             width={570}

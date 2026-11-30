@@ -46,7 +46,7 @@ export default function BG() {
       />
       <Image
         classname={style.logo}
-        alt={"Логотип HuntTeam"}
+        alt={"Логотип Хантим"}
         height={512}
         src={"/shadow.png"}
         width={667}

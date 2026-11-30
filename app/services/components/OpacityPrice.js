@@ -41,7 +41,7 @@ export default function OpacityPrice() {
         </p>
 
         <meta itemProp="serviceType" content="Разработка сайтов" />
-        <meta itemProp="provider" content="Huntteam.ru" />
+        <meta itemProp="provider" content="Хантим.рф" />
       </div>
     </section>
   );

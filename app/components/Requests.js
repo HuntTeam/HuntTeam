@@ -69,11 +69,11 @@ export default function Request() {
                   src={"/marks/kha.png"}
                 />
                 <Images
-                  alt={"Почтовая марка HuntTeam"}
+                  alt={"Почтовая марка Хантим"}
                   classname={style.mark}
                   height={72}
                   width={96}
-                  src={"/marks/huntteam.png"}
+                  src={"/marks/Хантим.png"}
                 />
               </div>
             </div>
@@ -125,7 +125,7 @@ export default function Request() {
                     </label>
                   </div>
                   <p className={style.input} style={{ paddingTop: "0px" }}>
-                    Многоуважаемая команда HuntTeam
+                    Многоуважаемая команда Хантим
                   </p>
                 </div>
               </div>

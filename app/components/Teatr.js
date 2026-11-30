@@ -18,7 +18,7 @@ export default function Teatr() {
                 />
               </div>
               <h1 className={style.title}>
-                <span className={style.titlePart}>HuntTeam Production</span>
+                <span className={style.titlePart}>Хантим Production</span>
                 <span className={`${style.titlePart} ${style.light}`}>
                   Web-Studia 2025
                 </span>

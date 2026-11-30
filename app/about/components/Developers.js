@@ -7,7 +7,7 @@ export default function Founders() {
     <section className={style.section}>
       <div className={style.logoContainer}>
         <Images
-          alt="Логотип веб-студии HuntTeam"
+          alt="Логотип веб-студии Хантим"
           src="/logoheader.svg"
           width={49}
           height={26}

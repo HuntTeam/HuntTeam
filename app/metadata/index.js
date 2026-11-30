@@ -1,19 +1,19 @@
 export const metadata = {
   title: {
-    template: "%s | HuntTeam",
-    default: "HuntTeam – креативная веб-студия из Абакана, Хакасия",
+    template: "%s | Хантим",
+    default: "Хантим – креативная веб-студия из Абакана, Хакасия",
   },
   description:
-    "HuntTeam – креативная веб-студия из Абакана, Хакасия. Разрабатываем сайты, веб-приложения, Telegram-боты, логотипы и рекламный дизайн с уникальным стилем и эффективным SEO.",
+    "Хантим – креативная веб-студия из Абакана, Хакасия. Разрабатываем сайты, веб-приложения, Telegram-боты, логотипы и рекламный дизайн с уникальным стилем и эффективным SEO.",
   keywords:
-    "HuntTeam, веб-студия, Абакан, Хакасия, сайты, веб-приложения, Telegram-боты, логотип, дизайн, digital, разработка сайтов, SEO",
-  authors: [{ name: "HuntTeam Production" }],
+    "Хантим, веб-студия, Абакан, Хакасия, сайты, веб-приложения, Telegram-боты, логотип, дизайн, digital, разработка сайтов, SEO",
+  authors: [{ name: "Хантим Production" }],
   openGraph: {
-    title: "HuntTeam – веб-студия из Абакана",
+    title: "Хантим – веб-студия из Абакана",
     description:
       "Креативные веб-продукты для бизнеса: сайты, веб-приложения, Telegram-боты, логотипы и дизайн.",
-    url: "https://huntteam.ru",
-    siteName: "HuntTeam",
+    url: "https://хантим.рф",
+    siteName: "Хантим",
     type: "website",
     images: [
       {
@@ -36,7 +36,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "HuntTeam – веб-студия из Абакана",
+    title: "Хантим – веб-студия из Абакана",
     description:
       "Цифровые решения: сайты, веб-приложения, Telegram-боты, логотипы.",
     images: ["/twitter-image-800x418.jpg"],
@@ -46,21 +46,21 @@ export const metadata = {
     shortcut: "/icon-32x32.png",
     apple: "/apple-icon.png",
     other: [{ rel: "icon", url: "/icon-192x192.png", sizes: "192x192" }],
-    metadataBase: new URL("https://huntteam.ru"),
+    metadataBase: new URL("https://хантим.рф"),
     alternates: {
-      canonical: "https://huntteam.ru",
+      canonical: "https://хантим.рф",
     },
     additionalMetaTags: [
       { name: "robots", content: "index, follow" },
-      { name: "author", content: "HuntTeam Production" },
+      { name: "author", content: "Хантим Production" },
     ],
     jsonLd: {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      name: "HuntTeam",
-      image: "https://huntteam.ru/opengraph-image.jpg",
-      "@id": "https://huntteam.ru",
-      url: "https://huntteam.ru",
+      name: "Хантим",
+      image: "https://хантим.рф/opengraph-image.jpg",
+      "@id": "https://хантим.рф",
+      url: "https://хантим.рф",
       telephone: "+7-XXX-XXX-XX-XX",
       address: {
         "@type": "PostalAddress",

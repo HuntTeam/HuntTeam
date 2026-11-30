@@ -13,11 +13,12 @@ export default function Header({ title }) {
 
   const toggleActive = () => {
     setIsActive((prev) => !prev);
-    document.body.style.overflowY = isActive ? "auto" : "hidden";
+    document.body.style.overflowY = isActive ? "scroll" : "hidden";
   };
 
   // Отслеживание позиции курсора
   useEffect(() => {
+    document.body.style.overflowY = "auto";
     const handleMouseMove = (e) => {
       setCursorY(e.clientY);
     };
@@ -29,9 +30,12 @@ export default function Header({ title }) {
     <header className={`${style.header} ${isActive ? style.active : ""}`}>
       <nav className={style.nav} aria-label="Основная навигация">
         {/* <HeaderCursor /> */}
-        <Link href="/" className={`${style.logoLink} ${isActive ? style.mob : ""}`}>
+        <Link
+          href="/"
+          className={`${style.logoLink} ${isActive ? style.mob : ""}`}
+        >
           <Image
-            alt="Логотип веб-студии HuntTeam"
+            alt="Логотип веб-студии Хантим"
             src="/logoheader.svg"
             width={49}
             height={26}
@@ -40,7 +44,10 @@ export default function Header({ title }) {
           />
         </Link>
         {title && (
-          <p className={`${style.titlePage} ${style.logoLink} ${isActive ? style.mob : ""}`} onClick={toggleActive}>
+          <p
+            className={`${style.titlePage} ${style.logoLink} ${isActive ? style.mob : ""}`}
+            onClick={toggleActive}
+          >
             {title}
           </p>
         )}

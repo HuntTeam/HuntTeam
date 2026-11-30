@@ -10,9 +10,9 @@ export default function Footer() {
     <footer className={style.footer} role="contentinfo">
       <div className={style.container}>
         {/* Логотип с ссылкой на главную */}
-        <Link href="/" aria-label="На главную страницу HuntTeam">
+        <Link href="/" aria-label="На главную страницу Хантим">
           <Images
-            alt="Логотип HuntTeam - веб-студия разработки сайтов"
+            alt="Логотип Хантим - веб-студия разработки сайтов"
             classname={style.logo}
             width={50}
             height={89}
@@ -60,15 +60,15 @@ export default function Footer() {
         <Change />
 
         <div className={style.copyright}>
-          <span>WebStudio HuntTeam © {currentYear}</span>
+          <span>WebStudio Хантим © {currentYear}</span>
         </div>
 
         <a
-          href="mailto:hello@huntteam.ru"
+          href="mailto:igorushakov005@gmail.com"
           className={style.emailLink}
           itemProp="email"
         >
-          hello@huntteam.ru
+          igorushakov005@gmail.com
         </a>
       </div>
     </footer>

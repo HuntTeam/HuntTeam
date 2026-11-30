@@ -66,7 +66,7 @@ export default function Contacts() {
               <li className={style.linkItem}>
                 <a
                   className={style.link}
-                  href="mailto:tech@huntteam.ru"
+                  href="mailto:igorushakov005@gmail.com"
                   itemProp="email"
                 >
                   Почта
@@ -95,7 +95,7 @@ export default function Contacts() {
           </div>
         </div>
 
-        {/* Карточка компании HuntTeam */}
+        {/* Карточка компании Хантим */}
         <div
           className={style.contactCard}
           style={{ backgroundImage: "none", background: "red" }}
@@ -105,7 +105,7 @@ export default function Contacts() {
           <div className={style.member}>
             <div className={style.info}>
               <h3 className={style.name} itemProp="name">
-                HuntTeam
+                Хантим
               </h3>
               <p className={style.role} itemProp="description">
                 Веб-студия
@@ -118,7 +118,7 @@ export default function Contacts() {
               itemType="https://schema.org/ImageObject"
             >
               <Images
-                alt="Логотип HuntTeam"
+                alt="Логотип Хантим"
                 classname={style.img}
                 height={74}
                 width={74}
@@ -141,7 +141,7 @@ export default function Contacts() {
               <li className={style.linkItem}>
                 <a
                   className={style.link}
-                  href="mailto:hello@huntteam.ru"
+                  href="mailto:yaroslawork16@gmail.com"
                   itemProp="email"
                 >
                   Почта
@@ -215,7 +215,7 @@ export default function Contacts() {
               <li className={style.linkItem}>
                 <a
                   className={style.link}
-                  href="mailto:designer@huntteam.ru"
+                  href="mailto:yaroslawork16@gmail.com"
                   itemProp="email"
                 >
                   Почта

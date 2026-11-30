@@ -112,7 +112,7 @@ export default function Works() {
       ],
       blocks: ["Fullstack", "Агрегатор", "IT", "Веб-приложение"],
       picture: "#",
-      titleCompany: "Huntteam.ru",
+      titleCompany: "Хантим.рф",
       icon: "",
       descriptionCompany:
         "Стартап по автоматизации поиска IT-вакансий и кандидатов.",

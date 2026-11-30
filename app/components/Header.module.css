@@ -3,7 +3,7 @@
   top: 0;
   left: 0;
   width: 100%;
-  z-index: 999;
+  z-index: 1000;
   display: flex;
   justify-content: center;
   padding-bottom: 35px;
@@ -12,7 +12,9 @@
 }
 .active {
   background-color: rgba(0, 0, 0, 0.637);
-  cursor: var(--red-dot) 5 5, auto;
+  cursor:
+    var(--red-dot) 5 5,
+    auto;
 }
 .header.active {
   height: 100%;
@@ -140,10 +142,15 @@
   width: 100%;
   justify-content: flex-end;
 }
-
+.mob {
+  opacity: 0 !important;
+}
 @media (max-width: 780px) {
   .menu {
     display: none;
+  }
+  .mob {
+    opacity: 1  !important;
   }
   .titlePage {
     font-size: 6vw;

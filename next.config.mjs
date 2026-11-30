@@ -12,7 +12,7 @@ const nextConfig = {
       },
       {
         protocol: "https",
-        hostname: "api.huntteam.ru",
+        hostname: "api.хантим.рф",
         pathname: "/api/v1/request",
       },
     ],
