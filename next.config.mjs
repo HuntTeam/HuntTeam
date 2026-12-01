@@ -1,8 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: 'export', // Включить статический экспорт
   reactStrictMode: true,
-  
   images: {
+    unoptimized: true, // Обязательно: статический экспорт не поддерживает серверную оптимизацию изображений
     remotePatterns: [
       {
         protocol: "http",
