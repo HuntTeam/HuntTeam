@@ -4,7 +4,8 @@
   cursor: s-resize;
   max-height: 900px;
   max-width: 1380px;
-
+  touch-action: none;
+  overscroll-behavior: contain;
   margin: auto;
   margin: 50px auto;
   height: 90vh;
@@ -60,7 +61,9 @@
 
   opacity: 1;
   visibility: visible;
-  transition: opacity 0.6s ease, visibility 0.6s ease;
+  transition:
+    opacity 0.6s ease,
+    visibility 0.6s ease;
   height: fit-content;
 }
 .none {
@@ -68,7 +71,7 @@
   /* opacity: 0; */
   /* visibility: hidden; */
   display: none;
-  pointer-events: none; 
+  pointer-events: none;
 }
 .imageWrapper {
   height: 100%;
@@ -117,5 +120,4 @@
   .imgItem {
     width: 100%;
   }
-  
 }

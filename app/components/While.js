@@ -1,8 +1,9 @@
 "use client";
 
-import { act, useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Images from "../Elements/Image";
 import style from "./While.module.css";
+
 const lockScroll = () => {
   document.body.style.overflowY = "hidden";
 };
@@ -14,6 +15,8 @@ const unlockScroll = () => {
 export default function While() {
   const [active, setActive] = useState(0);
   const containerRef = useRef(null);
+  const touchStartY = useRef(null);
+  const isLocked = useRef(false);
 
   const list = [
     {
@@ -70,51 +73,92 @@ export default function While() {
     },
   ];
 
+  // Блокируем скролл, когда секция в фокусе
   useEffect(() => {
     if (!containerRef.current) return;
 
     const observer = new IntersectionObserver(
-      (entries, observerInstance) => {
+      (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting && entry.intersectionRatio >= 0.5) {
-            lockScroll();
+            if (!isLocked.current) {
+              lockScroll();
+              isLocked.current = true;
+            }
           }
         });
       },
-      {
-        root: null,
-        threshold: 1,
-      }
+      { root: null, threshold: 0.5 }
     );
 
     observer.observe(containerRef.current);
 
     return () => {
-      if (containerRef.current) observer.unobserve(containerRef.current);
+      observer.disconnect();
+      unlockScroll();
+      isLocked.current = false;
     };
   }, []);
-  const handleWheel = (e) => {
-    e.preventDefault();
 
-    if (e.deltaY > 0) {
-      if (active < list.length - 1) {
-        setActive((prev) => prev + 0.2);
-      } else {
-        unlockScroll();
-      }
-    } else if (e.deltaY <= 0) {
-      if (active > 0) {
-        setActive((prev) => prev - 1);
-      } else {
-        unlockScroll();
-      }
+  const goNext = () => {
+    if (active < list.length - 1) {
+      setActive((prev) => prev + 1);
+    } else {
+      unlockScroll();
+      isLocked.current = false;
     }
   };
+
+  const goPrev = () => {
+    if (active > 0) {
+      setActive((prev) => prev - 1);
+    } else {
+      unlockScroll();
+      isLocked.current = false;
+    }
+  };
+
+  // Десктоп: колесо мыши
+  const handleWheel = (e) => {
+    e.preventDefault();
+    if (e.deltaY > 0) goNext();
+    else if (e.deltaY < 0) goPrev();
+  };
+
+  // Мобилка: тач
+  const handleTouchStart = (e) => {
+    touchStartY.current = e.touches[0].clientY;
+  };
+
+  const handleTouchMove = (e) => {
+    if (touchStartY.current == null) return;
+
+    const deltaY = touchStartY.current - e.touches[0].clientY;
+
+    // Порог, чтобы не срабатывало на микро-движениях
+    if (Math.abs(deltaY) < 40) return;
+
+    e.preventDefault();
+
+    if (deltaY > 0) goNext();
+    else goPrev();
+
+    // сбрасываем, чтобы не было серии срабатываний
+    touchStartY.current = null;
+  };
+
+  const handleTouchEnd = () => {
+    touchStartY.current = null;
+  };
+
   return (
     <section
       className={style.whileSection}
-      onWheel={handleWheel}
       ref={containerRef}
+      onWheel={handleWheel}
+      onTouchStart={handleTouchStart}
+      onTouchMove={handleTouchMove}
+      onTouchEnd={handleTouchEnd}
     >
       <div className={style.container}>
         <div className={style.header}>
@@ -123,10 +167,7 @@ export default function While() {
               Полный цикл
               <br />
             </span>
-            <span
-              className={style.titleSubtitle}
-              onClick={() => lockScroll()()}
-            >
+            <span className={style.titleSubtitle}>
               — от ТЗ до поддержки
             </span>
           </h2>
@@ -138,13 +179,10 @@ export default function While() {
             classname={style.imgItem}
             height={522}
             width={583}
-            src={`/${
-              list[Math.min(Math.max(Math.round(active), 0), list.length - 1)]
-                .img
-            }`}
+            src={`/${list[active].img}`}
           />
           <div className={style.emptyDiv}>
-            <span>{Math.max(1, Math.round(active) + 1)}</span>
+            <span>{active + 1}</span>
             <span>|</span>
             <span>{list.length}</span>
           </div>
@@ -155,7 +193,7 @@ export default function While() {
             key={index}
             data-index={index}
             className={`${style.step} ${
-              Math.round(active) === index ? "" : style.none
+              active === index ? "" : style.none
             }`}
           >
             <div className={style.iconWrapper}>
