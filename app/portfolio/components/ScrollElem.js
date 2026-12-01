@@ -46,8 +46,8 @@ export default function ScrollElem() {
       },
       {
         root: null,
-        rootMargin: '400px',
-      }
+        rootMargin: "400px",
+      },
     );
 
     sections.forEach((section) => observer.observe(section));
@@ -77,7 +77,6 @@ export default function ScrollElem() {
         <div
           className={`${style.sectionBlock} ${style.horizontalContainer}`}
           ref={container2Ref}
-          style={{ backgroundColor: "red" }}
         >
           {Array.from({ length: 8 }).map((_, index) => (
             <Image

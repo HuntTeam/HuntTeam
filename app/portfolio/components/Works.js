@@ -45,9 +45,9 @@ export default function Works() {
       descriptionCompany:
         "Крупный федеральный банк с широкой сетью отделений, предоставляющий услуги частным и корпоративным клиентам.",
       socialMedia: [
-        { type: "dprofile.svg", link: "" },
-        { type: "github.svg", link: "" },
-        { type: "behance.svg", link: "" },
+        { type: "dprofile.svg", link: "https://dprofile.ru/case/80099/rosbank-veb-prilozenie-dlia-terminala" },
+        { type: "github.svg", link: "https://github.com/IgorUshakov05/RosBank" },
+        { type: "behance.svg", link: "https://www.behance.net/gallery/204740919/ROSBANK-TERMINAL" },
       ],
     },
     {
@@ -117,9 +117,9 @@ export default function Works() {
       descriptionCompany:
         "Стартап по автоматизации поиска IT-вакансий и кандидатов.",
       socialMedia: [
-        { type: "dprofile.svg", link: "" },
-        { type: "github.svg", link: "" },
-        { type: "behance.svg", link: "" },
+        { type: "dprofile.svg", link: "https://dprofile.ru/case/77055/webhunt-brending-uxui-grafika" },
+        { type: "github.svg", link: "https://github.com/search?q=owner%3AIgorUshakov05+repo%3AIgorUshakov05%2FtimeEventWebHunt&type=code" },
+        { type: "behance.svg", link: "https://www.behance.net/gallery/203214451/WebHunt-Brending-UXUI-Logos" },
       ],
     },
     {
@@ -148,14 +148,14 @@ export default function Works() {
       ],
       blocks: ["UX", "UI", "3D", "Образование"],
       picture: "#",
-      titleCompany: "Спектрум Lab",
+      titleCompany: "Спектрум",
       icon: "",
       descriptionCompany:
         "Учебная лаборатория, разрабатывающая продукты в сфере 3D и AR.",
       socialMedia: [
-        { type: "dprofile.svg", link: "" },
-        { type: "github.svg", link: "" },
-        { type: "behance.svg", link: "" },
+        // { type: "dprofile.svg", link: "" },
+        { type: "github.svg", link: "https://github.com/IgorUshakov05/spectrum-client" },
+        // { type: "behance.svg", link: "" },
       ],
     },
     {
